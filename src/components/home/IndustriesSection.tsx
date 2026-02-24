@@ -1,30 +1,34 @@
 'use client';
 
 import Link from 'next/link';
-import { Factory, HeartPulse, Truck, ArrowUpRight } from 'lucide-react';
+import Image from 'next/image';
+import { ArrowUpRight } from 'lucide-react';
 import SectionHeading from '@/components/ui/SectionHeading';
 
 const industries = [
   {
-    icon: Factory,
     name: 'Manufacturing',
     description: 'Multi-facility performance optimization, lean operations, and supply chain excellence for manufacturers across the Pacific Northwest and beyond.',
     href: '/industries/manufacturing',
-    stats: '40+ manufacturing engagements',
+    stats: 'Pacific Northwest manufacturers',
+    image: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=1470&auto=format&fit=crop',
+    imageAlt: 'Modern manufacturing facility',
   },
   {
-    icon: HeartPulse,
     name: 'Healthcare',
     description: 'HR process design, culture development, and operational improvements for multi-location healthcare providers.',
     href: '/industries/healthcare',
     stats: 'Multi-location healthcare systems',
+    image: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?q=80&w=1453&auto=format&fit=crop',
+    imageAlt: 'Healthcare facility',
   },
   {
-    icon: Truck,
     name: 'Transportation & Logistics',
     description: 'Strategic operations leadership for transportation companies including CEO-level management of international logistics subsidiaries.',
     href: '/about',
     stats: 'International logistics leadership',
+    image: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=1470&auto=format&fit=crop',
+    imageAlt: 'Logistics and transportation operations',
   },
 ];
 
@@ -43,26 +47,33 @@ export default function IndustriesSection() {
             <Link
               key={industry.name}
               href={industry.href}
-              className="group relative bg-gray-light rounded-2xl p-8 hover:bg-navy transition-all duration-500 overflow-hidden"
+              className="group relative rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 hover:-translate-y-1"
             >
-              <div className="relative z-10">
-                <div className="w-16 h-16 rounded-2xl bg-crimson/10 group-hover:bg-white/10 flex items-center justify-center mb-6 transition-colors duration-500">
-                  <industry.icon className="w-8 h-8 text-crimson group-hover:text-gold transition-colors duration-500" />
-                </div>
+              {/* Background Image */}
+              <div className="relative h-80">
+                <Image
+                  src={industry.image}
+                  alt={industry.imageAlt}
+                  fill
+                  className="object-cover group-hover:scale-105 transition-transform duration-700"
+                  sizes="(max-width: 768px) 100vw, 33vw"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-navy via-navy/60 to-transparent" />
+              </div>
 
-                <h3 className="text-2xl font-heading font-bold text-navy group-hover:text-white mb-3 transition-colors duration-500">
+              {/* Content overlay */}
+              <div className="absolute bottom-0 left-0 right-0 p-6">
+                <h3 className="text-2xl font-heading font-bold text-white mb-2">
                   {industry.name}
                 </h3>
-
-                <p className="text-slate group-hover:text-gray-300 text-sm leading-relaxed mb-6 transition-colors duration-500">
+                <p className="text-gray-300 text-sm leading-relaxed mb-4 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
                   {industry.description}
                 </p>
-
                 <div className="flex items-center justify-between">
-                  <span className="text-xs font-medium text-crimson group-hover:text-gold transition-colors duration-500">
+                  <span className="text-xs font-medium text-gold">
                     {industry.stats}
                   </span>
-                  <ArrowUpRight className="w-5 h-5 text-gray-300 group-hover:text-gold transition-all duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" />
+                  <ArrowUpRight className="w-5 h-5 text-gold opacity-0 group-hover:opacity-100 transition-all duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" />
                 </div>
               </div>
             </Link>

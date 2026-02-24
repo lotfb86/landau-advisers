@@ -29,7 +29,7 @@ const faqs = [
   },
   {
     question: 'What makes Landau Advisers different from other consulting firms?',
-    answer: 'Robert Landau does not just advise. He implements. With 25+ years of hands-on leadership experience including serving as CEO of LOTS Group Canada, he brings an operator\'s perspective to every engagement. We work in the trenches with your team, not from an ivory tower.',
+    answer: 'Robert Landau does not just advise. He implements. With over 20 years of hands-on leadership experience including serving as CEO of LOTS Group Canada, he brings an operator\'s perspective to every engagement. We work in the trenches with your team, not from an ivory tower.',
   },
 ];
 

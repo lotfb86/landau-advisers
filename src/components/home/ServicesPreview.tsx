@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import Image from 'next/image';
 import { ArrowUpRight, Settings, TrendingUp, Users, Target, Layers, GraduationCap } from 'lucide-react';
 import SectionHeading from '@/components/ui/SectionHeading';
 
@@ -45,8 +46,19 @@ const services = [
 
 export default function ServicesPreview() {
   return (
-    <section className="py-20 md:py-28 bg-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section className="py-20 md:py-28 bg-white relative">
+      {/* Subtle background image */}
+      <div className="absolute inset-0 opacity-[0.03]">
+        <Image
+          src="https://images.unsplash.com/photo-1497215842964-222b430dc094?q=80&w=2070&auto=format&fit=crop"
+          alt=""
+          fill
+          className="object-cover"
+          sizes="100vw"
+        />
+      </div>
+
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
           label="What We Do"
           title="Services That Drive Real Results"
@@ -58,11 +70,14 @@ export default function ServicesPreview() {
             <Link
               key={service.title}
               href={service.href}
-              className="group relative p-8 rounded-2xl border border-gray-200 hover:border-crimson/30 hover:shadow-xl transition-all duration-300 bg-white hover:-translate-y-1"
+              className="group relative p-8 rounded-2xl border border-gray-200 hover:border-crimson/30 hover:shadow-2xl transition-all duration-300 bg-white hover:-translate-y-1"
               style={{ animationDelay: `${index * 100}ms` }}
             >
+              {/* Top gradient accent on hover */}
+              <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-crimson to-gold rounded-t-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+
               <div className="flex items-start justify-between mb-6">
-                <div className="w-14 h-14 rounded-xl bg-navy/5 flex items-center justify-center group-hover:bg-crimson/10 transition-colors duration-300">
+                <div className="w-14 h-14 rounded-xl bg-gradient-to-br from-navy/5 to-crimson/5 flex items-center justify-center group-hover:from-crimson/10 group-hover:to-gold/10 transition-all duration-300">
                   <service.icon className="w-7 h-7 text-navy group-hover:text-crimson transition-colors duration-300" />
                 </div>
                 <ArrowUpRight className="w-5 h-5 text-gray-300 group-hover:text-crimson transition-all duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" />

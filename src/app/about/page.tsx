@@ -6,7 +6,7 @@ import { Award, Globe, Users, TrendingUp, Briefcase, Heart, ArrowRight, CheckCir
 
 export const metadata: Metadata = generatePageMetadata({
   title: 'About Robert Landau | Management Consultant Portland, OR',
-  description: 'Meet Robert Landau — 25+ years of management consulting experience across manufacturing, healthcare, and logistics. CEO of LOTS Group Canada. Based in Portland, Oregon.',
+  description: 'Meet Robert Landau — over 20 years of management consulting experience across manufacturing, healthcare, and logistics. CEO of LOTS Group Canada. Based in Portland, Oregon.',
   path: '/about',
 });
 
@@ -52,7 +52,7 @@ export default function AboutPage() {
               Leadership Is the Liberation of Talent
             </h1>
             <p className="mt-6 text-xl text-gray-300 leading-relaxed">
-              Robert Landau has spent over 25 years helping organizations unlock the potential of their people, optimize their operations, and achieve results that matter.
+              Robert Landau has spent over 20 years helping organizations unlock the potential of their people, optimize their operations, and achieve results that matter.
             </p>
           </div>
         </div>
@@ -103,7 +103,7 @@ export default function AboutPage() {
                     Robert Landau grew up in Montreal, Canada, and has lived and worked across North America — from Northern Canadian mining towns to the Deep South, and now Portland, Oregon. This breadth of experience across industries, geographies, and cultures gives him a perspective that most consultants simply don&apos;t have.
                   </p>
                   <p>
-                    With over 25 years leading Sales, Operations, HR, and Finance initiatives, Robert has built a career around one core belief: <strong className="text-navy">great consulting means getting in the trenches with your client, not watching from the sidelines.</strong>
+                    With over 20 years leading Sales, Operations, HR, and Finance initiatives, Robert has built a career around one core belief: <strong className="text-navy">great consulting means getting in the trenches with your client, not watching from the sidelines.</strong>
                   </p>
                   <p>
                     He has saved his clients more than <strong className="text-navy">$100 million</strong> by helping them close their &ldquo;execution gap&rdquo; — the distance between strategy and results. His approach blends proven methodologies with custom solutions tailored to each organization&apos;s unique culture, people, and challenges.

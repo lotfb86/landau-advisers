@@ -114,7 +114,7 @@ export default function ResultsPage() {
               Results That Speak
             </h1>
             <p className="text-xl text-gray-300 leading-relaxed">
-              Over 25 years and $100M+ in documented client savings. Here are some representative examples of the impact we have delivered across industries.
+              Over 20 years and $100M+ in documented client savings. Here are some representative examples of the impact we have delivered across industries.
             </p>
           </div>
         </div>
@@ -126,9 +126,8 @@ export default function ResultsPage() {
           <div className="max-w-5xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-6">
             {[
               { metric: '$100M+', label: 'Client savings delivered' },
-              { metric: '25+', label: 'Years of experience' },
-              { metric: '200+', label: 'Engagements completed' },
-              { metric: '95%', label: 'Client satisfaction rate' },
+              { metric: '20+', label: 'Years of experience' },
+              { metric: 'Many', label: 'Industries served' },
             ].map((stat, i) => (
               <div key={i} className="text-center">
                 <p className="text-3xl md:text-4xl font-bold text-crimson">{stat.metric}</p>
@@ -206,7 +205,7 @@ export default function ResultsPage() {
       <section className="py-20 bg-white">
         <div className="container mx-auto px-6 text-center">
           <p className="text-sm text-slate mb-12 max-w-2xl mx-auto italic">
-            Note: Client identities and specific details have been anonymized to protect confidentiality. Metrics represent actual results achieved during our engagements.
+            Note: The case studies presented are representative and illustrative of the types of engagements and outcomes we deliver. Client identities and specific details have been anonymized to protect confidentiality.
           </p>
           <SectionHeading
             label="Your Story Next?"

@@ -4,7 +4,7 @@ const siteUrl = 'https://landauadvisers.com';
 
 export const siteMetadata = {
   name: 'Landau Advisers',
-  description: 'Portland-based management consulting firm. Over 25 years of experience driving operational excellence, leadership development, and business transformation. Saved clients $100M+.',
+  description: 'Portland-based management consulting firm. Over 20 years of experience driving operational excellence, leadership development, and business transformation. Saved clients $100M+.',
   url: siteUrl,
   phone: '(503) 475-1199',
   email: 'robert@landauadvisers.com',

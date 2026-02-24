@@ -1,29 +1,31 @@
 'use client';
 
-import { Star, Quote } from 'lucide-react';
+import Image from 'next/image';
+import { ArrowRight } from 'lucide-react';
 import SectionHeading from '@/components/ui/SectionHeading';
+import Button from '@/components/ui/Button';
 
-const testimonials = [
+const principles = [
   {
-    quote: 'Robert transformed our manufacturing operations in ways we didn\'t think were possible. His hands-on approach and refusal to just hand over a report made all the difference.',
-    author: 'VP of Operations',
-    company: 'Multi-Facility Manufacturer',
-    industry: 'Manufacturing',
-    result: '40% reduction in operational costs',
+    number: '01',
+    title: 'We Get in the Trenches',
+    description: 'Great consulting means working alongside your team, not watching from the sidelines. We implement — we don\'t just advise.',
+    image: 'https://images.unsplash.com/photo-1521737711867-e3b97375f902?q=80&w=1287&auto=format&fit=crop',
+    imageAlt: 'Team collaboration in modern workspace',
   },
   {
-    quote: 'The leadership development program Robert designed for our executive team has fundamentally changed how we operate. Our leaders are more aligned, more effective, and more confident.',
-    author: 'Chief Executive Officer',
-    company: 'Regional Healthcare Provider',
-    industry: 'Healthcare',
-    result: 'Executive team alignment achieved in 90 days',
+    number: '02',
+    title: 'Tailored, Never Cookie-Cutter',
+    description: 'Every organization has a unique culture, history, and set of challenges. We tailor our approach to fit your reality — not a pre-made playbook.',
+    image: 'https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=1470&auto=format&fit=crop',
+    imageAlt: 'Strategic planning session with team',
   },
   {
-    quote: 'Any individual or organization wanting to transform both personally and professionally would be fortunate to have Robert in their corner. He brings a rare combination of emotional intelligence and systems thinking.',
-    author: 'Senior Executive',
-    company: 'Pacific Northwest Enterprise',
-    industry: 'Professional Services',
-    result: 'Cultural transformation across 5 locations',
+    number: '03',
+    title: 'Results That Last',
+    description: 'We build internal capabilities so your improvements sustain long after the engagement ends. The goal is independence, not dependency.',
+    image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1415&auto=format&fit=crop',
+    imageAlt: 'Business growth and analytics dashboard',
   },
 ];
 
@@ -36,39 +38,47 @@ export default function TestimonialsSection() {
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
-          label="Client Success"
-          title="What Our Clients Say"
-          description="Real results from real engagements. Our clients' success is the best measure of our work."
+          label="Our Approach"
+          title="What Makes Us Different"
+          description="We've saved our clients more than $100 million by closing the gap between strategy and execution."
           dark
         />
 
         <div className="grid md:grid-cols-3 gap-8">
-          {testimonials.map((testimonial, index) => (
+          {principles.map((principle) => (
             <div
-              key={index}
-              className="relative bg-white/5 backdrop-blur-sm rounded-2xl p-8 border border-white/10 hover:border-gold/30 transition-all duration-300"
+              key={principle.number}
+              className="group relative bg-white/5 backdrop-blur-sm rounded-2xl overflow-hidden border border-white/10 hover:border-gold/30 transition-all duration-500"
             >
-              <Quote className="w-10 h-10 text-gold/30 mb-4" />
-
-              <div className="flex gap-1 mb-4">
-                {[...Array(5)].map((_, i) => (
-                  <Star key={i} className="w-4 h-4 fill-gold text-gold" />
-                ))}
+              {/* Image */}
+              <div className="relative h-48 overflow-hidden">
+                <Image
+                  src={principle.image}
+                  alt={principle.imageAlt}
+                  fill
+                  className="object-cover group-hover:scale-105 transition-transform duration-700"
+                  sizes="(max-width: 768px) 100vw, 33vw"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-navy via-navy/40 to-transparent" />
+                <div className="absolute bottom-4 left-4">
+                  <span className="text-4xl font-heading font-bold text-gold/40">{principle.number}</span>
+                </div>
               </div>
 
-              <p className="text-gray-300 text-sm leading-relaxed mb-6">
-                &ldquo;{testimonial.quote}&rdquo;
-              </p>
-
-              <div className="pt-4 border-t border-white/10">
-                <p className="text-white font-semibold text-sm">{testimonial.author}</p>
-                <p className="text-gray-400 text-xs mt-0.5">{testimonial.company}</p>
-                <div className="mt-3 inline-flex items-center px-3 py-1 bg-gold/10 rounded-full">
-                  <span className="text-gold text-xs font-medium">{testimonial.result}</span>
-                </div>
+              {/* Content */}
+              <div className="p-6">
+                <h3 className="text-xl font-heading font-bold text-white mb-3">{principle.title}</h3>
+                <p className="text-gray-300 text-sm leading-relaxed">{principle.description}</p>
               </div>
             </div>
           ))}
+        </div>
+
+        <div className="mt-12 text-center">
+          <Button href="/results" variant="outline" className="border-white/30 text-white hover:bg-white hover:text-navy">
+            See Our Client Results
+            <ArrowRight className="w-4 h-4 ml-2" />
+          </Button>
         </div>
       </div>
     </section>

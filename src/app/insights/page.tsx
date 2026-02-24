@@ -51,7 +51,7 @@ const articles = [
     date: 'November 2024',
   },
   {
-    title: 'Building a Culture of Continuous Improvement: Lessons from 25 Years in the Field',
+    title: 'Building a Culture of Continuous Improvement: Lessons from 20 Years in the Field',
     excerpt: 'Culture does not change with a memo. It changes through consistent leadership behavior, visible wins, and systems that reinforce the right actions every day.',
     category: 'Culture',
     readTime: '9 min read',
@@ -91,7 +91,7 @@ export default function InsightsPage() {
               Ideas That Drive Results
             </h1>
             <p className="text-xl text-gray-300 leading-relaxed">
-              Practical insights on operational excellence, leadership, and business transformation from 25+ years in the field.
+              Practical insights on operational excellence, leadership, and business transformation from over 20 years in the field.
             </p>
           </div>
         </div>

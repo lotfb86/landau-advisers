@@ -54,7 +54,7 @@ export default function Header() {
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between">
-          <Logo variant={isScrolled ? 'dark' : 'dark'} />
+          <Logo variant={isScrolled ? 'dark' : 'light'} />
 
           {/* Desktop Nav */}
           <nav className="hidden lg:flex items-center gap-1">
@@ -70,7 +70,7 @@ export default function Header() {
                   className={`flex items-center gap-1 px-4 py-2 text-sm font-medium rounded-lg transition-colors duration-200 ${
                     isScrolled
                       ? 'text-charcoal hover:text-crimson hover:bg-gray-light'
-                      : 'text-charcoal hover:text-crimson hover:bg-white/10'
+                      : 'text-white/90 hover:text-white hover:bg-white/10'
                   }`}
                 >
                   {item.name}
@@ -98,7 +98,9 @@ export default function Header() {
           <div className="hidden lg:flex items-center gap-4">
             <a
               href="tel:+15034751199"
-              className="flex items-center gap-2 text-sm font-medium text-navy hover:text-crimson transition-colors"
+              className={`flex items-center gap-2 text-sm font-medium transition-colors ${
+                isScrolled ? 'text-navy hover:text-crimson' : 'text-white/80 hover:text-white'
+              }`}
             >
               <Phone className="w-4 h-4" />
               (503) 475-1199
@@ -110,7 +112,7 @@ export default function Header() {
 
           {/* Mobile Menu Button */}
           <button
-            className="lg:hidden p-2 rounded-lg hover:bg-gray-100"
+            className={`lg:hidden p-2 rounded-lg ${isScrolled ? 'hover:bg-gray-100 text-charcoal' : 'hover:bg-white/10 text-white'}`}
             onClick={() => setMobileOpen(!mobileOpen)}
             aria-label="Toggle menu"
           >

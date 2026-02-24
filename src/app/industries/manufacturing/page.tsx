@@ -6,7 +6,7 @@ import Button from '@/components/ui/Button';
 
 export const metadata: Metadata = generatePageMetadata({
   title: 'Manufacturing Consulting | Landau Advisers',
-  description: 'Expert manufacturing consulting: lean implementation, production optimization, quality systems, and supply chain improvement. 25+ years of hands-on manufacturing leadership experience.',
+  description: 'Expert manufacturing consulting: lean implementation, production optimization, quality systems, and supply chain improvement. Over 20 years of hands-on manufacturing leadership experience.',
   path: '/industries/manufacturing',
 });
 
@@ -161,10 +161,10 @@ export default function ManufacturingPage() {
           />
           <div className="max-w-4xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-6">
             {[
-              { metric: '30-40%', label: 'Waste reduction' },
-              { metric: '25%+', label: 'Throughput improvement' },
-              { metric: '50%', label: 'Reduction in rework' },
-              { metric: '95%+', label: 'On-time delivery' },
+              { metric: 'Up to 40%', label: 'Waste reduction' },
+              { metric: 'Up to 25%', label: 'Throughput improvement' },
+              { metric: 'Up to 50%', label: 'Reduction in rework' },
+              { metric: '95%+', label: 'On-time delivery target' },
             ].map((stat, i) => (
               <div key={i} className="bg-white/5 backdrop-blur rounded-xl p-6 text-center border border-white/10">
                 <p className="text-3xl font-bold text-gold mb-2">{stat.metric}</p>

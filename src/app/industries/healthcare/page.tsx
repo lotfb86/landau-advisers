@@ -166,10 +166,10 @@ export default function HealthcarePage() {
           />
           <div className="max-w-4xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-6">
             {[
-              { metric: '40%', label: 'Reduction in wait times' },
-              { metric: '25%', label: 'Administrative cost savings' },
-              { metric: '30%', label: 'Improvement in staff satisfaction' },
-              { metric: '20%', label: 'Increase in patient throughput' },
+              { metric: 'Up to 40%', label: 'Reduction in wait times' },
+              { metric: 'Up to 25%', label: 'Administrative cost savings' },
+              { metric: 'Up to 30%', label: 'Improvement in staff satisfaction' },
+              { metric: 'Up to 20%', label: 'Increase in patient throughput' },
             ].map((stat, i) => (
               <div key={i} className="bg-white/5 backdrop-blur rounded-xl p-6 text-center border border-white/10">
                 <p className="text-3xl font-bold text-gold mb-2">{stat.metric}</p>

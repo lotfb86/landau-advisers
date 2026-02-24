@@ -6,14 +6,14 @@ import Button from '@/components/ui/Button';
 
 export const metadata: Metadata = generatePageMetadata({
   title: 'Operational Excellence Consulting | Landau Advisers',
-  description: 'Streamline operations, eliminate waste, and build systems that deliver consistent results. 25+ years of hands-on experience driving operational transformation.',
+  description: 'Streamline operations, eliminate waste, and build systems that deliver consistent results. Over 20 years of hands-on experience driving operational transformation.',
   path: '/services/operational-excellence',
 });
 
 const outcomes = [
-  { metric: '30-40%', label: 'Reduction in operational waste' },
-  { metric: '25%', label: 'Improvement in throughput' },
-  { metric: '50%', label: 'Faster cycle times' },
+  { metric: 'Up to 40%', label: 'Reduction in operational waste' },
+  { metric: 'Up to 25%', label: 'Improvement in throughput' },
+  { metric: 'Up to 50%', label: 'Faster cycle times' },
   { metric: '20%+', label: 'Cost reduction in first year' },
 ];
 
@@ -72,7 +72,7 @@ export default function OperationalExcellencePage() {
               Operational Excellence
             </h1>
             <p className="text-xl text-gray-300 leading-relaxed mb-8">
-              Streamline operations, eliminate waste, and build systems that deliver consistent, measurable results. We bring 25+ years of hands-on experience to every engagement.
+              Streamline operations, eliminate waste, and build systems that deliver consistent, measurable results. We bring over 20 years of hands-on experience to every engagement.
             </p>
             <Button href="/contact" variant="primary" size="lg">
               Discuss Your Operations

@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     template: '%s | Landau Advisers',
   },
   description:
-    'Portland-based management consulting firm. Over 25 years driving operational excellence, leadership development, and business transformation. Saved clients $100M+. Schedule a free strategy session.',
+    'Portland-based management consulting firm. Over 20 years driving operational excellence, leadership development, and business transformation. Saved clients $100M+. Schedule a free strategy session.',
   metadataBase: new URL('https://landauadvisers.com'),
   alternates: {
     canonical: 'https://landauadvisers.com',
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Landau Advisers | Management Consulting Portland, OR',
     description:
-      'Over 25 years driving operational excellence and business transformation. Saved clients $100M+.',
+      'Over 20 years driving operational excellence and business transformation. Saved clients $100M+.',
     url: 'https://landauadvisers.com',
     siteName: 'Landau Advisers',
     locale: 'en_US',
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Landau Advisers | Management Consulting Portland, OR',
     description:
-      'Over 25 years driving operational excellence and business transformation. Saved clients $100M+.',
+      'Over 20 years driving operational excellence and business transformation. Saved clients $100M+.',
   },
   robots: {
     index: true,
